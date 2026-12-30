@@ -67,34 +67,34 @@ export interface ProfileLinks {
  */
 export const PORTFOLIO_STATS = {
   total: {
-    problemsSolved: 1600,
+    problemsSolved: 1700,
   },
   leetcode: {
     handle: "invisiblemanfromheart",
-    problemsSolved: 850,
+    problemsSolved: 880,
     rating: 1982,
     tier: "Knight",
     topPercentage: "3.50%",
   },
   codeforces: {
     handle: "priyanshuguptacoder",
-    problemsSolved: 500,
+    problemsSolved: 560,
     rating: 1609,
     tier: "Expert",
   },
   codechef: {
     handle: "priyanshu9696",
-    rating: 1687,
+    rating: 1724,
     starCount: 3,
   },
   atcoder: {
     handle: "TheAlgoEdge",
-    rating: 886,
+    rating: 1386,
     tier: "Green",
   },
   consistency: {
-    streak: 320,
-    activeDays: 325,
+    streak: 340,
+    activeDays: 335,
     asOf: "December 2026",
   },
   education: {
@@ -108,13 +108,13 @@ export const PORTFOLIO_STATS = {
  * Update any URL here to propagate across Hero, Competitive Programming, Contact, and SEO.
  */
 export const PROFILE_LINKS = {
-  github: "https://github.com/priyanshuguptacoder",
+  github: "https://github.com/DeathNoteDev/",
   linkedin: "https://www.linkedin.com/in/priyanshu-gupta-b98689376/",
-  leetcode: "https://leetcode.com/u/invisiblemanfromheart/",
-  codeforces: "https://codeforces.com/profile/priyanshuguptacoder",
+  leetcode: "https://leetcode.com/u/_DeathNote/",
+  codeforces: "https://codeforces.com/profile/DeathNote",
   codechef: "https://www.codechef.com/users/priyanshu9696",
-  atcoder: "https://atcoder.jp/users/TheAlgoEdge",
-  codolio: "https://codolio.com/profile/priyanshuguptacoder",
+  atcoder: "https://atcoder.jp/users/Death_Note",
+  codolio: "https://codolio.com/profile/Death_Note",
 } as const satisfies ProfileLinks;
 
 // ── Formatting Helpers ────────────────────────────────────────────────────────
