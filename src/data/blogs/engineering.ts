@@ -33,7 +33,7 @@ export function createEngineeringBlogs(stats: PortfolioStats): Blog[] {
       "beyond-1600-problems-competitive-programming-journey",
     ],
     content: `
-Most problem trackers answer a single shallow question: *how many problems have I solved?* When I started building my [Competitive Programming Tracker](https://github.com/priyanshuguptacoder/LeetCode-Tracker) (live at [competativeprogrammingtrackerpriyanshu.vercel.app](https://competativeprogrammingtrackerpriyanshu.vercel.app/)), I wanted to answer a harder engineering and learning question: **am I retaining patterns and maintaining consistency, or just grinding randomly?**
+Most problem trackers answer a single shallow question: *how many problems have I solved?* When I started building my [Competitive Programming Tracker](https://github.com/DeathNoteDev/LeetCode-Tracker) (live at [competativeprogrammingtrackerpriyanshu.vercel.app](https://competativeprogrammingtrackerpriyanshu.vercel.app/)), I wanted to answer a harder engineering and learning question: **am I retaining patterns and maintaining consistency, or just grinding randomly?**
 
 ## Platform-Aware Problem IDs and Day Boundaries
 
@@ -93,7 +93,7 @@ Building this tracker taught me how much cleaner frontend analytics become when 
       "scalable-backend-nodejs-mongodb",
     ],
     content: `
-[Vingo](https://github.com/priyanshuguptacoder/Vingo-Food-Delivery-App) (live at [vingo-food-delivery-app-1.onrender.com](https://vingo-food-delivery-app-1.onrender.com/)) is a full-stack food delivery platform supporting three distinct workflows: **Customers** discovering restaurants and placing orders, **Restaurants** managing items and order preparation, and **Delivery** tracking and OTP verification.
+[Vingo](https://github.com/DeathNoteDev/Vingo-Food-Delivery-App) (live at [vingo-food-delivery-app-1.onrender.com](https://vingo-food-delivery-app-1.onrender.com/)) is a full-stack food delivery platform supporting three distinct workflows: **Customers** discovering restaurants and placing orders, **Restaurants** managing items and order preparation, and **Delivery** tracking and OTP verification.
 
 ## Backend Modular Architecture
 
@@ -150,7 +150,7 @@ Making \`io\` accessible via \`app.set("io", io)\` lets REST controllers persist
       "rest-api-design-best-practices",
     ],
     content: `
-When students revise for technical exams, raw LLM chat outputs are rarely usable as study material—text walls lack hierarchy, diagrams, and clean export. I built [PrepMind AI (ExamNotesAI)](https://github.com/priyanshuguptacoder/ExamNotesAI) (live at [prepmind-ai-xpzl.onrender.com](https://prepmind-ai-xpzl.onrender.com/)) to turn study topics into structured, exam-oriented notes, diagrams, and downloadable PDFs.
+When students revise for technical exams, raw LLM chat outputs are rarely usable as study material—text walls lack hierarchy, diagrams, and clean export. I built [PrepMind AI (ExamNotesAI)](https://github.com/DeathNoteDev/ExamNotesAI) (live at [prepmind-ai-xpzl.onrender.com](https://prepmind-ai-xpzl.onrender.com/)) to turn study topics into structured, exam-oriented notes, diagrams, and downloadable PDFs.
 
 ## End-to-End Study Workflow Architecture
 

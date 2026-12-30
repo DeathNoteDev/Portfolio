@@ -95,36 +95,36 @@ beforeAll(() => {
 
 describe("portfolioStats single source of truth", () => {
   it("stores valid canonical recorded statistics without embedded UI styles", () => {
-    expect(PORTFOLIO_STATS.total.problemsSolved).toBe(1600);
+    expect(PORTFOLIO_STATS.total.problemsSolved).toBe(1700);
     expect(PORTFOLIO_STATS.leetcode.rating).toBe(1982);
     expect(PORTFOLIO_STATS.leetcode.tier).toBe("Knight");
     expect(PORTFOLIO_STATS.codeforces.rating).toBe(1609);
     expect(PORTFOLIO_STATS.codeforces.tier).toBe("Expert");
     expect(PORTFOLIO_STATS.codechef.starCount).toBe(3);
-    expect(PORTFOLIO_STATS.atcoder.rating).toBe(886);
-    expect(PORTFOLIO_STATS.consistency.streak).toBe(320);
-    expect(PORTFOLIO_STATS.consistency.activeDays).toBe(325);
+    expect(PORTFOLIO_STATS.atcoder.rating).toBe(1386);
+    expect(PORTFOLIO_STATS.consistency.streak).toBe(340);
+    expect(PORTFOLIO_STATS.consistency.activeDays).toBe(335);
     expect("tierTextColor" in PORTFOLIO_STATS.atcoder).toBe(false);
     expect("stars" in PORTFOLIO_STATS.codechef).toBe(false);
   });
 
   it("formats problem counts with plus sign and exact ratings without plus sign", () => {
-    expect(formatProblemCount(PORTFOLIO_STATS.total.problemsSolved)).toBe("1600+");
-    expect(formatProblemCountFormatted(PORTFOLIO_STATS.total.problemsSolved)).toBe("1,600+");
-    expect(formatProblemCount(PORTFOLIO_STATS.leetcode.problemsSolved)).toBe("850+");
-    expect(formatProblemCount(PORTFOLIO_STATS.codeforces.problemsSolved)).toBe("500+");
+    expect(formatProblemCount(PORTFOLIO_STATS.total.problemsSolved)).toBe("1700+");
+    expect(formatProblemCountFormatted(PORTFOLIO_STATS.total.problemsSolved)).toBe("1,700+");
+    expect(formatProblemCount(PORTFOLIO_STATS.leetcode.problemsSolved)).toBe("880+");
+    expect(formatProblemCount(PORTFOLIO_STATS.codeforces.problemsSolved)).toBe("560+");
 
     expect(formatExactRating(PORTFOLIO_STATS.leetcode.rating)).toBe("1982");
     expect(formatExactRating(PORTFOLIO_STATS.codeforces.rating)).toBe("1609");
-    expect(formatExactRating(PORTFOLIO_STATS.codechef.rating)).toBe("1687");
-    expect(formatExactRating(PORTFOLIO_STATS.atcoder.rating)).toBe("886");
+    expect(formatExactRating(PORTFOLIO_STATS.codechef.rating)).toBe("1724");
+    expect(formatExactRating(PORTFOLIO_STATS.atcoder.rating)).toBe("1386");
     expect(formatExactRating(PORTFOLIO_STATS.leetcode.rating)).not.toContain("+");
   });
 
   it("derives CodeChef tier, stars, and summary labels dynamically from numeric starCount", () => {
     expect(formatCodeChefTier(3)).toBe("3 Star");
     expect(formatCodeChefStars(3)).toBe("⭐️⭐️⭐️");
-    expect(STATS_LABELS.totalProblems).toBe("1600+ Problems Solved");
+    expect(STATS_LABELS.totalProblems).toBe("1700+ Problems Solved");
     expect(PROFILE_INFO.leetcode).toContain("1982");
     expect(CURRENT_STATS_SUMMARY.some((line) => line.includes("3 Star"))).toBe(true);
 
@@ -137,13 +137,13 @@ describe("portfolioStats single source of truth", () => {
   });
 
   it("centralizes all seven verified profile links", () => {
-    expect(PROFILE_LINKS.github).toContain("priyanshuguptacoder");
+    expect(PROFILE_LINKS.github).toContain("DeathNoteDev");
     expect(PROFILE_LINKS.linkedin).toContain("priyanshu-gupta-b98689376");
-    expect(PROFILE_LINKS.leetcode).toContain("invisiblemanfromheart");
-    expect(PROFILE_LINKS.codeforces).toContain("priyanshuguptacoder");
+    expect(PROFILE_LINKS.leetcode).toContain("_DeathNote");
+    expect(PROFILE_LINKS.codeforces).toContain("DeathNote");
     expect(PROFILE_LINKS.codechef).toContain("priyanshu9696");
-    expect(PROFILE_LINKS.atcoder).toContain("TheAlgoEdge");
-    expect(PROFILE_LINKS.codolio).toContain("priyanshuguptacoder");
+    expect(PROFILE_LINKS.atcoder).toContain("Death_Note");
+    expect(PROFILE_LINKS.codolio).toContain("Death_Note");
   });
 });
 

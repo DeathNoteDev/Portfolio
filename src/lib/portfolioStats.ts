@@ -70,14 +70,14 @@ export const PORTFOLIO_STATS = {
     problemsSolved: 1700,
   },
   leetcode: {
-    handle: "invisiblemanfromheart",
+    handle: "_DeathNote",
     problemsSolved: 880,
     rating: 1982,
     tier: "Knight",
     topPercentage: "3.50%",
   },
   codeforces: {
-    handle: "priyanshuguptacoder",
+    handle: "DeathNote",
     problemsSolved: 560,
     rating: 1609,
     tier: "Expert",
@@ -88,7 +88,7 @@ export const PORTFOLIO_STATS = {
     starCount: 3,
   },
   atcoder: {
-    handle: "TheAlgoEdge",
+    handle: "Death_Note",
     rating: 1386,
     tier: "Green",
   },
